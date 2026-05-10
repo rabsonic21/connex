@@ -2,7 +2,7 @@ require('dotenv').config();
 
 module.exports = {
   telegram: {
-    botToken: process.env.TELEGRAM_BOT_TOKEN || 'TOKEN',
+    botToken: process.env.TELEGRAM_BOT_TOKEN || '123456:ABCDEF',
     chatId: process.env.TELEGRAM_CHAT_ID || '647949978',
   },
   scanner: {
